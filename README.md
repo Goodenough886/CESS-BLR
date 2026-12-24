@@ -3,8 +3,7 @@
 Official code and verified result tables for the submission to *IEEE Sensors
 Journal*.
 
-**Support-Restricted Blink Correction in Single-Channel EEG Sensors With
-Cross-Event Templates, Flank Prediction, and Adaptive Write Boundaries**
+**Support-Restricted Blink Correction in Single-Channel EEG Sensors**
 
 Yuyang Xian and Ke Li  
 Department of Biomedical Engineering, Institute of Intelligent Medical

@@ -6,9 +6,13 @@ ORIGINAL=P/'out'
 def check_files():
     f=P/'SHA256SUMS.txt'
     if f.exists():
+        text_suffixes={'.py','.md','.csv','.json','.txt'}
         for line in f.read_text(encoding='utf8').splitlines():
             h,k=line.split('  ',1)
-            assert hashlib.sha256((P/k).read_bytes()).hexdigest()==h,k
+            data=(P/k).read_bytes()
+            if Path(k).suffix.lower() in text_suffixes:
+                data=data.replace(b'\r\n',b'\n')
+            assert hashlib.sha256(data).hexdigest()==h,k
         print('Archive hashes verified')
 def run(folder,raw):
     env=dict(os.environ,PYTHONUNBUFFERED='1',ABL_OUT=str(folder.resolve()),N_JOBS=str(args.workers),
