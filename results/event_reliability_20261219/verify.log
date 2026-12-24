@@ -1,0 +1,9 @@
+API, write support, gain limits and invalid-input tests passed
+All input sizes, score tables, controller hashes and event counts verified.
+Cross-fit diagnostics 3566 rows
+ channel  cohort     delta        lo       hi
+       1  Guided -0.002949 -0.009931 0.005473
+       1 Natural  0.002472 -0.001639 0.008260
+       2  Guided  0.008211 -0.003664 0.022225
+       2 Natural  0.015493  0.001667 0.035490
+Successfully compared 24 tables in 13.7 s

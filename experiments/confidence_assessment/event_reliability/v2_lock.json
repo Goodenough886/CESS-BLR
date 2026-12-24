@@ -1,0 +1,15 @@
+{
+ "files": {
+  "features.py": "11a99434f3f5d0ab324a014c6da809fd28c1a48192434651ce4d00b7e00eb9bf",
+  "controller.py": "2d2a8bef1c4323c423214da03e31218f95a64e9fa41fb29e91b0ca02d1569583",
+  "policy.py": "0e5367b8761cdc8d4eebef20eaca3fe8a17d63d2011785ade2dd912be5c2188b",
+  "selective.py": "8c0b76069a2b9c81c1fc0e0a3567ca0d7eeda4b991571b3b79dbf15b059a0791",
+  "pairs.json": "6d8972407ad4ec3774f4adcad959f2aaf2cd4ec0a95df2045b949b0fc206f4c9",
+  "development.json": "2ee71d562ec7c455208b239e99075b40beb506f2788b01dc8ab53f3c8f653365",
+  "design.py": "2eeb4bbd9059276748f8f080afdfc5e7cb92bcc50b11c2599618c36c764f4986",
+  "transfer.py": "1fce37df4bb669386d4a4529cbbd2240d1ec13736b2576cc9c5426ade8609546",
+  "video_input.py": "84289528d4120d1cab90cf61c2b5b7d81d140121a68bb84cc3d2c0fa87fd5921",
+  "real.py": "70acaf72ff2eb85b17cc7130ccd63170247121184f5c989b7d5c1fad78182399"
+ },
+ "plan": "Exploratory V2 after V1. Check Fp2 alone in same sessions, MMIDB R01 recordings of same people and unused 35 bank indices, 0 / one or three blinks, varied timing. Never refit to these outcomes."
+}

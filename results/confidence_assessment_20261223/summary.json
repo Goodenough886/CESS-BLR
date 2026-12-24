@@ -1,0 +1,42 @@
+{
+  "seed": 20261223,
+  "generated": "2026-12-24T09:37:25+0800",
+  "environment": {
+    "python": "3.14.6",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3"
+  },
+  "input_sha256": {
+    "audit_video.csv": "978fb1958e3218e4e0981977fe4d0ef531f7972fa37c540eaf57c53248e123a3",
+    "audit_inject.csv": "a7b8e72ced41743810de5f9823d1081441fe107041184098c3c0b4f3b7dccf80",
+    "video_results.csv": "97c7f079a3fdedbf617820f093e98ab5fafa00825ff8036127f86de958cddc6a",
+    "injections.csv": "ca55334055a41265c679dd840ab9d234bfcb5b8362349e723deaf5a9527c7caa",
+    "calibration.csv": "62c3710bf4900ccb3de931464419f4be2c9442095ae83b4add354a48fde7a808",
+    "paired.csv": "945f5b355d5f870e4088c5150f54244d07beeedc98927542b8e4edb615ca91dc",
+    "by_pass.csv": "ebb7278ad566c57107879e03230bdf711d5dbba65510da88dd452d6a63fd337b",
+    "reliability.csv": "ba6184fbdc59f583e0f68d833b06534b5f60acc055306f329fb2cf7cb5ce1f82",
+    "rank_auc.csv": "b9e8612bd11603e11ae15dc7c4d3b573d33fabe8b2cc14b82fcaf41e388ac4ba"
+  },
+  "tolerance_ms": 100.0,
+  "matching": "one-to-one Hungarian assignment, peak distance <= 20 samples at 200 Hz",
+  "note": "matched/unmatched are annotation-based labels; unmatched is not asserted to be a physiological false positive.",
+  "video": {
+    "candidates": 3566,
+    "matched": 3245,
+    "auroc": {
+      "ch1_Guided_all": 0.8961234745154343,
+      "ch1_Guided_seed": 0.8725393700787402,
+      "ch1_Guided_rescue": 0.6811145510835913,
+      "ch1_Natural_all": 0.9531868999878479,
+      "ch1_Natural_seed": 0.9334061370287485,
+      "ch1_Natural_rescue": 0.8178571428571428,
+      "ch2_Guided_all": 0.8825757575757576,
+      "ch2_Guided_seed": 0.8203730874030601,
+      "ch2_Guided_rescue": 0.774,
+      "ch2_Natural_all": 0.9318960388931055,
+      "ch2_Natural_seed": 0.9144434654919237,
+      "ch2_Natural_rescue": 0.8306327160493827
+    }
+  },
+  "runtime_s": 136.911
+}

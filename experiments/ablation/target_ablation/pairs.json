@@ -1,0 +1,392 @@
+[
+ {
+  "bg": 90,
+  "donor": 17,
+  "piece": 1,
+  "sign": -1
+ },
+ {
+  "bg": 7,
+  "donor": 18,
+  "piece": 2,
+  "sign": -1
+ },
+ {
+  "bg": 13,
+  "donor": 19,
+  "piece": 2,
+  "sign": 1
+ },
+ {
+  "bg": 88,
+  "donor": 20,
+  "piece": 4,
+  "sign": 1
+ },
+ {
+  "bg": 14,
+  "donor": 21,
+  "piece": 5,
+  "sign": -1
+ },
+ {
+  "bg": 81,
+  "donor": 22,
+  "piece": 3,
+  "sign": 1
+ },
+ {
+  "bg": 26,
+  "donor": 23,
+  "piece": 0,
+  "sign": 1
+ },
+ {
+  "bg": 103,
+  "donor": 24,
+  "piece": 4,
+  "sign": -1
+ },
+ {
+  "bg": 58,
+  "donor": 25,
+  "piece": 5,
+  "sign": 1
+ },
+ {
+  "bg": 73,
+  "donor": 26,
+  "piece": 2,
+  "sign": -1
+ },
+ {
+  "bg": 32,
+  "donor": 27,
+  "piece": 1,
+  "sign": 1
+ },
+ {
+  "bg": 12,
+  "donor": 28,
+  "piece": 5,
+  "sign": -1
+ },
+ {
+  "bg": 44,
+  "donor": 29,
+  "piece": 1,
+  "sign": 1
+ },
+ {
+  "bg": 36,
+  "donor": 30,
+  "piece": 1,
+  "sign": 1
+ },
+ {
+  "bg": 9,
+  "donor": 31,
+  "piece": 3,
+  "sign": -1
+ },
+ {
+  "bg": 42,
+  "donor": 32,
+  "piece": 2,
+  "sign": -1
+ },
+ {
+  "bg": 46,
+  "donor": 33,
+  "piece": 0,
+  "sign": -1
+ },
+ {
+  "bg": 60,
+  "donor": 34,
+  "piece": 5,
+  "sign": 1
+ },
+ {
+  "bg": 70,
+  "donor": 35,
+  "piece": 4,
+  "sign": 1
+ },
+ {
+  "bg": 83,
+  "donor": 36,
+  "piece": 1,
+  "sign": -1
+ },
+ {
+  "bg": 92,
+  "donor": 37,
+  "piece": 3,
+  "sign": -1
+ },
+ {
+  "bg": 104,
+  "donor": 38,
+  "piece": 4,
+  "sign": 1
+ },
+ {
+  "bg": 91,
+  "donor": 39,
+  "piece": 3,
+  "sign": -1
+ },
+ {
+  "bg": 67,
+  "donor": 40,
+  "piece": 4,
+  "sign": 1
+ },
+ {
+  "bg": 59,
+  "donor": 17,
+  "piece": 0,
+  "sign": 1
+ },
+ {
+  "bg": 80,
+  "donor": 18,
+  "piece": 3,
+  "sign": 1
+ },
+ {
+  "bg": 93,
+  "donor": 19,
+  "piece": 1,
+  "sign": 1
+ },
+ {
+  "bg": 100,
+  "donor": 20,
+  "piece": 5,
+  "sign": 1
+ },
+ {
+  "bg": 74,
+  "donor": 21,
+  "piece": 0,
+  "sign": 1
+ },
+ {
+  "bg": 97,
+  "donor": 22,
+  "piece": 2,
+  "sign": -1
+ },
+ {
+  "bg": 41,
+  "donor": 23,
+  "piece": 4,
+  "sign": 1
+ },
+ {
+  "bg": 40,
+  "donor": 24,
+  "piece": 0,
+  "sign": -1
+ },
+ {
+  "bg": 10,
+  "donor": 25,
+  "piece": 0,
+  "sign": 1
+ },
+ {
+  "bg": 106,
+  "donor": 26,
+  "piece": 5,
+  "sign": 1
+ },
+ {
+  "bg": 6,
+  "donor": 27,
+  "piece": 2,
+  "sign": -1
+ },
+ {
+  "bg": 79,
+  "donor": 28,
+  "piece": 1,
+  "sign": 1
+ },
+ {
+  "bg": 68,
+  "donor": 29,
+  "piece": 4,
+  "sign": 1
+ },
+ {
+  "bg": 31,
+  "donor": 30,
+  "piece": 5,
+  "sign": -1
+ },
+ {
+  "bg": 84,
+  "donor": 31,
+  "piece": 4,
+  "sign": -1
+ },
+ {
+  "bg": 38,
+  "donor": 32,
+  "piece": 4,
+  "sign": 1
+ },
+ {
+  "bg": 25,
+  "donor": 33,
+  "piece": 5,
+  "sign": 1
+ },
+ {
+  "bg": 62,
+  "donor": 34,
+  "piece": 5,
+  "sign": -1
+ },
+ {
+  "bg": 53,
+  "donor": 35,
+  "piece": 2,
+  "sign": 1
+ },
+ {
+  "bg": 28,
+  "donor": 36,
+  "piece": 0,
+  "sign": 1
+ },
+ {
+  "bg": 101,
+  "donor": 37,
+  "piece": 2,
+  "sign": -1
+ },
+ {
+  "bg": 78,
+  "donor": 38,
+  "piece": 4,
+  "sign": 1
+ },
+ {
+  "bg": 22,
+  "donor": 39,
+  "piece": 0,
+  "sign": -1
+ },
+ {
+  "bg": 108,
+  "donor": 40,
+  "piece": 3,
+  "sign": 1
+ },
+ {
+  "bg": 1,
+  "donor": 20,
+  "piece": 1,
+  "sign": -1
+ },
+ {
+  "bg": 3,
+  "donor": 29,
+  "piece": 0,
+  "sign": -1
+ },
+ {
+  "bg": 16,
+  "donor": 26,
+  "piece": 5,
+  "sign": 1
+ },
+ {
+  "bg": 17,
+  "donor": 38,
+  "piece": 2,
+  "sign": 1
+ },
+ {
+  "bg": 18,
+  "donor": 32,
+  "piece": 5,
+  "sign": -1
+ },
+ {
+  "bg": 20,
+  "donor": 36,
+  "piece": 1,
+  "sign": 1
+ },
+ {
+  "bg": 27,
+  "donor": 23,
+  "piece": 2,
+  "sign": 1
+ },
+ {
+  "bg": 29,
+  "donor": 30,
+  "piece": 4,
+  "sign": 1
+ },
+ {
+  "bg": 33,
+  "donor": 39,
+  "piece": 4,
+  "sign": -1
+ },
+ {
+  "bg": 43,
+  "donor": 19,
+  "piece": 3,
+  "sign": -1
+ },
+ {
+  "bg": 54,
+  "donor": 27,
+  "piece": 3,
+  "sign": 1
+ },
+ {
+  "bg": 55,
+  "donor": 18,
+  "piece": 1,
+  "sign": -1
+ },
+ {
+  "bg": 64,
+  "donor": 34,
+  "piece": 4,
+  "sign": 1
+ },
+ {
+  "bg": 66,
+  "donor": 33,
+  "piece": 5,
+  "sign": -1
+ },
+ {
+  "bg": 69,
+  "donor": 22,
+  "piece": 1,
+  "sign": -1
+ },
+ {
+  "bg": 95,
+  "donor": 17,
+  "piece": 5,
+  "sign": 1
+ },
+ {
+  "bg": 99,
+  "donor": 31,
+  "piece": 5,
+  "sign": -1
+ }
+]

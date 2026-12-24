@@ -1,0 +1,2 @@
+inputs: results\event_reliability_20261219\out
+video candidates: 3566  injections candidates: 12044

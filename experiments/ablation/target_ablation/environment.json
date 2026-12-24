@@ -1,0 +1,31 @@
+{
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows",
+  "libs": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "pywt": "1.8.0"
+  },
+  "source": {
+    "cess_blr/config.py": "5782cf2a5fa574d1f7d01ddc4da1e26940116c09a00d2017e07c8200b37be0d9",
+    "cess_blr/detect.py": "575c2733b9a33c1af14e2aa747decb8576fc0313be518d11795cc9e957c1635f",
+    "cess_blr/estimate.py": "9473b8eaa72cae7cc4a8d3d93428802a8edbf803416d12a52fb8ac44989d9df5",
+    "cess_blr/subspace.py": "35fc35f264e16e27ffe24689210e4c988c3517b21bcfc1536c34aacdf1f6c97d",
+    "cess_blr/core.py": "5984e054e1041c5b0d66a59ff127ed8afbe3ab2f5cb14f6e048959f62753ca1e",
+    "cess_blr/optimized.py": "1363d952a31d2cbbd044fbd10266629128355e88d9e15163a648f82ab4b69389",
+    "cess_blr/refine.py": "3e50eb2596c442468f44cd6372ffc24b4c057fa3a506597e0d12dce1ae0b64ef",
+    "cess_blr/strict_local.py": "d2b03dbf4ea354751b52263441c3f369961a9f2cf0ff3fc0435d6e8794464313",
+    "cess_blr/adaptive.py": "ab8e1a985c4db6045451b2485ac8fb613813e9af4f1f3c666abbd557cb4ca96b",
+    "cess_blr/protected.py": "cd8fd7d0910801f4ff356f11ba28cfa5ada6453602fe5b82aeaf41b2bf71d640",
+    "cess_blr/__init__.py": "2261d836ef605697729f3966fdc9a787ba5c69a681b19ec33fb7e10ebe33a621"
+  },
+  "bank": "ecc6e5b2c3f4259c47af5e0e20279e8f5274e73e97cd5a94e9c8f1c1acb25071",
+  "data_folders": [
+    "MMIDB",
+    "ERP",
+    "EEG-IO",
+    "EEG-VV",
+    "EEG-VR"
+  ]
+}

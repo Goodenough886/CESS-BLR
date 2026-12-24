@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or the result tables, please cite the repository and the associated paper."
+title: "CESS-BLR and CESS-BLR-AT: support-restricted blink correction in single-channel EEG sensors"
+type: software
+version: 1.2.0
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/Goodenough886/CESS-BLR"
+url: "https://github.com/Goodenough886/CESS-BLR"
+authors:
+  - family-names: Xian
+    given-names: Yuyang
+  - family-names: Li
+    given-names: Ke
+    email: "kli@sdu.edu.cn"
+    affiliation: "Department of Biomedical Engineering, Institute of Intelligent Medical Engineering, School of Control Science and Engineering, Shandong University, Jinan 250061, China"
+keywords:
+  - electroencephalography
+  - eye blinks
+  - ocular artifacts
+  - single-channel EEG
+  - artifact removal
+  - event-related potentials
+  - ridge regression
+  - reproducible research

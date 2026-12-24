@@ -1,0 +1,19 @@
+{
+  "brief": {
+    "contrast": 4.25,
+    "half_width": 0.025,
+    "smooth": true,
+    "strong": 0.45,
+    "threshold": 4.0,
+    "z_min": 2.2
+  },
+  "inner": {
+    "confidence": 3.0,
+    "gain": 0.5,
+    "hz": 5.0
+  },
+  "spectral": {
+    "min_hz": 6.0,
+    "weight": 0.9
+  }
+}

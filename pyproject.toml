@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cess-blr"
+version = "1.2.0"
+description = "Support-Restricted Blink Correction in Single-Channel EEG Sensors With Cross-Event Templates, Flank Prediction, and Adaptive Write Boundaries"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Yuyang Xian" },
+  { name = "Ke Li", email = "kli@sdu.edu.cn" },
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.11",
+  "PyWavelets>=1.4",
+  "threadpoolctl>=3.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["cess_blr*"]

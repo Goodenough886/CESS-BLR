@@ -1,0 +1,17 @@
+# Python / build caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Raw / derived waveforms and working documents are never redistributed
+*.mat
+*.npy
+*.npz
+*.docx
+*.pdf
+
+# Publication figures are tracked (PNG + vector PDF)
+!figures/*.pdf

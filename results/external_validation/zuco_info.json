@@ -1,0 +1,20 @@
+{
+  "file": "ZuCo_ZAB_run1_E22_blinks.zip",
+  "zip_sha256": "23260aaebc26a56694ec6f893c092842bdde6b1894fd4728d13f0162840ef09d",
+  "raw_fs": 500,
+  "raw_samples": 151408,
+  "samples": 60563,
+  "fs": 200,
+  "raw_duration_s": 302.816,
+  "labels": 60,
+  "eligible_labels": 59,
+  "peaks": 50,
+  "eligible_peaks": 50,
+  "off_samples": 46855,
+  "off_changed": 1025,
+  "off_rms": 2.3802645606500024,
+  "off_input_rms": 14.401176757968928,
+  "raw_sha": "a982e0644fe097674c60df72ce0b92b2ead4c644cf6cd327362438390dbc42ec",
+  "input_sha": "d2e0fb62a850c1fb99e784e09e21ee4317567057248412ba5b1b6b827a6b277a",
+  "output_sha": "a5d701675f997752df18cca0e43e7d22fe741bc8caff959674e40b30ed401701"
+}
