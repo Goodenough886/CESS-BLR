@@ -8,8 +8,10 @@ import numpy as np
 from cess_blr import (
     adaptive_clean,
     clean,
+    confidence_adaptive_clean,
     optimized_clean,
     overlap_add_at_clean,
+    overlap_add_ca_clean,
     overlap_add_clean,
     protected_clean,
     streaming_at_clean,
@@ -31,6 +33,8 @@ def main():
         choices=(
             "strict-local",
             "strict-local-at",
+            "confidence-adaptive",
+            "confidence-adaptive-ola",
             "overlap-add",
             "overlap-add-at",
             "streaming",
@@ -60,6 +64,10 @@ def main():
         y, _ = strict_local_clean(x, fs)
     elif args.method == "strict-local-at":
         y, _ = strict_local_at_clean(x, fs)
+    elif args.method == "confidence-adaptive":
+        y, _ = confidence_adaptive_clean(x, fs)
+    elif args.method == "confidence-adaptive-ola":
+        y = overlap_add_ca_clean(x, fs)
     elif args.method == "overlap-add-at":
         y = overlap_add_at_clean(x, fs)
     elif args.method == "streaming-at":

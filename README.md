@@ -1,4 +1,4 @@
-# CESS-BLR & CESS-BLR-AT
+# CESS-BLR, CESS-BLR-AT and CESS-BLR-CA
 
 Official code and verified result tables for the submission to *IEEE Sensors
 Journal*.
@@ -21,6 +21,10 @@ Jinan 250061, China (correspondence: kli@sdu.edu.cn)
   explicit support. Samples outside the support are returned bitwise unchanged.
 - **CESS-BLR-AT** (`cess_blr_at.strict_local_at_clean`): an adaptive
   half-height write boundary with an opposite-polarity tail gate.
+- **CESS-BLR-CA** (`cess_blr_ca.confidence_adaptive_clean`) uses event
+  reliability to retain, scale or defer the frozen fit's correction. The
+  default Guard policy can only shrink its write mask. The
+  [specification](docs/CONFIDENCE_ADAPTIVE_SPEC.md) defines all nine policies.
 - **Event-level confidence assessment** (`experiments/confidence_assessment/`):
   a post-estimation ranking score derived from the frozen estimator's event
   diagnostics, with its validated evidence. The score is **not** used inside
@@ -29,10 +33,24 @@ Jinan 250061, China (correspondence: kli@sdu.edu.cn)
   protocol that compares cleaners at a matched blink attenuation instead of at
   their native suppression strength.
 
-Version 1.2.0 is the submitted code. The public release also contains the
-targeted ablation, the 300-epoch split audit and curated result tables.
+**v1.3.0-jsen** adds the optional CA controller and the
+[independent evaluation](docs/INDEPENDENT_VALIDATION.md). The submitted
+estimator and AT implementation remain frozen at `v1.2.0-jsen` (`4cd07fb`).
+The CLI still defaults to `strict-local`.
 
-## Verified results at a glance
+## Independent evaluation in v1.3.0
+
+On 35 EEGMAT × ds003490 pairs at 30 s and approximately 80% attenuation,
+CA reduced mean off-blink RRMSE from 0.0892 to 0.0487. Whole-record RRMSE
+rose from 0.3934 to 0.4150. At 10 s CA reached only 74.99% attenuation.
+The evaluation is exploratory. See the [protocol and limitations](docs/INDEPENDENT_VALIDATION.md)
+before comparing methods or interpreting event matches.
+
+[Core comparisons](figures/Fig_R1_Independent_Core_v2.pdf) ·
+[Confidence and correction](figures/Fig_R2_Confidence_Adaptive.pdf) ·
+[Stratified ablation](figures/Fig_R3_Stratified_Ablation.pdf)
+
+## Submitted v1.2.0 results at a glance
 
 | Evaluation | CESS-BLR-AT | CESS-BLR | Key reference |
 | --- | --- | --- | --- |
@@ -63,10 +81,14 @@ pip install -r requirements-analysis.txt   # optional: the confidence figure
 import numpy as np
 from cess_blr import (
     CausalSlidingBufferATCleaner,
+    confidence_adaptive_clean,
+    confidence_adaptive_variants,
     cross_calibrate_equal_attenuation,
     overlap_add_at_clean,
+    overlap_add_ca_clean,
     overlap_add_clean,
     streaming_at_clean,
+    streaming_ca_clean,
     streaming_clean,
     strict_local_at_clean,
     strict_local_clean,
@@ -74,14 +96,19 @@ from cess_blr import (
 
 cleaned_at, diag_at = strict_local_at_clean(x, fs=256.0)
 cleaned, diag = strict_local_clean(x, fs=256.0)
+cleaned_ca, diag_ca = confidence_adaptive_clean(x, fs=256.0)
+audit = diag_ca["audit"]  # Includes deferred events, scores, gains and actions
+variants = confidence_adaptive_variants(x, fs=256.0)  # A0 through Guard
 
 # Long record: 30-s blocks, 4-s raised-cosine overlap
 cleaned_long = overlap_add_at_clean(x_long, fs=200.0, window_s=30.0, overlap_s=4.0)
+ca_long = overlap_add_ca_clean(x_long, fs=200.0)
 
 # Causal delayed-commit streaming
 cleaned_stream, step_ms = streaming_at_clean(
     x_long, fs=200.0, buffer_s=30.0, hop_s=2.0, lookahead_s=2.0
 )
+ca_stream, ca_step_ms = streaming_ca_clean(x_long, fs=200.0)
 ```
 
 Command line and tests:
@@ -90,7 +117,15 @@ Command line and tests:
 python -B -m unittest discover -s tests -p "test_standalone*.py" -v
 python -B clean_signal.py input.npy cleaned_at.npy --fs 256 --method strict-local-at
 python -B clean_signal.py input.npy cleaned_core.npy --fs 256 --method strict-local
+python -B clean_signal.py input.npy cleaned_ca.npy --fs 256 --method confidence-adaptive
+python -B clean_signal.py input.npy cleaned_ca_long.npy --fs 200 --method confidence-adaptive-ola
 ```
+
+For CA, blocks up to 3 s bypass scoring and retain the short-block output.
+Inputs shorter than 16 samples pass through unchanged. The optional Klados
+regression reads only ten training rows from `CESS_BLR_KLADOS_MIXED` or
+`../databasic/blinkeeg/mixed.npy`. It skips when the file is absent.
+All synthetic tests run without external data.
 
 Re-analysis of the event-level confidence evidence (no raw EEG required):
 
@@ -105,6 +140,7 @@ python -B -X utf8 experiments/confidence_assessment/verify_event_reliability.py
 ```
 cess_blr/            core estimator, equal-attenuation module, experimental CESS variants
 cess_blr_at/         adaptive half-height write boundary (CESS-BLR-AT)
+cess_blr_ca/         confidence-adaptive controller (CESS-BLR-CA)
 clean_signal.py      command-line cleaner
 experiments/
   confidence_assessment/   event-level reliability code + re-analysis
@@ -135,9 +171,9 @@ tests/               standalone unit and property tests
   not a subject-level split. An audit found 12 exact overlapping pairs, 8 of
   which cross the development/validation boundary (8 of 150 validation epochs).
   See `docs/DATA_SPLIT_AUDIT.md`.
-- The event-level score is a post-estimation analysis. It is not computed by
-  `strict_local_clean` or `strict_local_at_clean`, and it is not a calibrated
-  probability. See `docs/CONFIDENCE_ASSESSMENT.md`.
+- The [original confidence analysis](docs/CONFIDENCE_ASSESSMENT.md) ranks
+  events after fitting. Only the optional CA controller uses this ranking
+  to adjust the subtraction. The score is uncalibrated.
 - The three-contribution framing (confidence assessment; controlled artifact
   subtraction; matched-attenuation fidelity) is the submitted narrative over the
   same frozen estimator.

@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this code or the result tables, please cite the repository and the associated paper."
-title: "CESS-BLR and CESS-BLR-AT: support-restricted blink correction in single-channel EEG sensors"
+title: "CESS-BLR, CESS-BLR-AT and CESS-BLR-CA: support-restricted blink correction in single-channel EEG sensors"
 type: software
-version: 1.2.0
-date-released: 2026-12-22
+version: 1.3.0
+date-released: 2026-12-26
 license: MIT
 repository-code: "https://github.com/Goodenough886/CESS-BLR"
 url: "https://github.com/Goodenough886/CESS-BLR"

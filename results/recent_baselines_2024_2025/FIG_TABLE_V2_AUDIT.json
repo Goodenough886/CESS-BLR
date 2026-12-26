@@ -1,0 +1,154 @@
+{
+  "manifests_before": {
+    "manifests/protocol_lock.sha256": {
+      "sha256": "46236c742a382d01725683ced0a03259e85ee4e3f652e4d64ea09146b4910856",
+      "passed": 1,
+      "total": 1
+    },
+    "manifests/ca_module_lock.sha256": {
+      "sha256": "4213ab0085d1554f5e37c2d0bd879e2ba1db215c40b631ce152bcff79e3be70c",
+      "passed": 2,
+      "total": 2
+    },
+    "results/PHASE3_OUTPUTS.sha256": {
+      "sha256": "dcad8451390f01836fd5d8edf3947fe43af170811eb16a3a16bb6e2351793089",
+      "passed": 88,
+      "total": 88
+    },
+    "results/PHASE4_OUTPUTS.sha256": {
+      "sha256": "7b66d72de421bd36e996df4dbc85b704aec207eca37121f55bbee15c79736891",
+      "passed": 42,
+      "total": 42
+    },
+    "results/recent_baselines_2024_2025/RECENT_BASELINES_OUTPUTS.sha256": {
+      "sha256": "85ed9c1cccf563f20958b864eb9fe0e23c6eabc21d51d27b61136e1a4892e831",
+      "passed": 29,
+      "total": 29
+    }
+  },
+  "manifests_after": {
+    "manifests/protocol_lock.sha256": {
+      "sha256": "46236c742a382d01725683ced0a03259e85ee4e3f652e4d64ea09146b4910856",
+      "passed": 1,
+      "total": 1
+    },
+    "manifests/ca_module_lock.sha256": {
+      "sha256": "4213ab0085d1554f5e37c2d0bd879e2ba1db215c40b631ce152bcff79e3be70c",
+      "passed": 2,
+      "total": 2
+    },
+    "results/PHASE3_OUTPUTS.sha256": {
+      "sha256": "dcad8451390f01836fd5d8edf3947fe43af170811eb16a3a16bb6e2351793089",
+      "passed": 88,
+      "total": 88
+    },
+    "results/PHASE4_OUTPUTS.sha256": {
+      "sha256": "7b66d72de421bd36e996df4dbc85b704aec207eca37121f55bbee15c79736891",
+      "passed": 42,
+      "total": 42
+    },
+    "results/recent_baselines_2024_2025/RECENT_BASELINES_OUTPUTS.sha256": {
+      "sha256": "85ed9c1cccf563f20958b864eb9fe0e23c6eabc21d51d27b61136e1a4892e831",
+      "passed": 29,
+      "total": 29
+    }
+  },
+  "unchanged_original": {
+    "scripts/10_make_revision_figures.py": "6742281ffacc13c1c3b04ea106d4cd0460a7c6e7917f88e9c940517faab2ffca"
+  },
+  "verified_csv_sha256": {
+    "results/independent_core/iclean_summary.csv": "605add3fc1ef0f49f7d3a69ed5abcb3a34574378893886db8bb66a3a6f0e706f",
+    "results/independent_core/i10s_matched80_summary.csv": "186ec36d18eeae744f9b66b67913e81018b53cb5f1752e1704a140e7a7d38a8c",
+    "results/independent_core/i10s_by_snr.csv": "30946d67bdcaf0cc1b338be3057eeeec7356d5d787b6ffa92723c370de631ba6",
+    "results/independent_core/i30s_matched80_summary.csv": "0d09233bd43e60e103f42741b205e7d40444a82e5f3da305b8052be7ff001878",
+    "results/independent_core/i30s_by_snr.csv": "993a9800795b7cf3246d9ca445d5a9ce9c4f486ea1dc57b41d8731e5155f7a35",
+    "results/recent_baselines_2024_2025/iclean_summary.csv": "d427fa506e53485136e4e9c900fd1a5d8fd4f2610a961e8d2b198e4f85658f01",
+    "results/recent_baselines_2024_2025/i10s_matched80_summary.csv": "3ffaa5cb3de2219f8f48f0e9ba81382405895398001233483da4e91a9d94ce7d",
+    "results/recent_baselines_2024_2025/i10s_by_snr.csv": "486ad7e33edac7ff906c659d38f18e381523f89f79aea7845d396a590a104057",
+    "results/recent_baselines_2024_2025/i30s_matched80_summary.csv": "a412cca502a846d443f4da67bca5cb0d912380eb6b6b28d8b292e49ffa6d5097",
+    "results/recent_baselines_2024_2025/i30s_by_snr.csv": "d9e5b84952d1b30a42c382c135bd9107cf7650d4f2673617e7df84a7370ac1b9",
+    "results/recent_baselines_2024_2025/runtime_single_core_ms.csv": "3a458b96ccd1837bc81560375b83636deae5b9d04665593922afd107ebb56afc"
+  },
+  "figure": {
+    "dimensions_in": [
+      7.16,
+      7.6
+    ],
+    "methods": [
+      "CESS-BLR",
+      "CESS-BLR-CA",
+      "TCN",
+      "VME-DWT MATLAB",
+      "VME-DWT L4",
+      "FBLPF-ABOW",
+      "FBLPF-ABOW (sym)",
+      "STMS (JSEN25)",
+      "MCA",
+      "FBSE-EWT-LPATV"
+    ],
+    "curves_per_panel": {
+      "b": 9,
+      "c": 10,
+      "d": 9,
+      "e": 10
+    },
+    "snr_points_per_curve": 6,
+    "pdf": {
+      "text_boxes": 174,
+      "pairs_checked": 15051,
+      "text_overlaps": 0,
+      "out_of_bounds": 0,
+      "dimensions_pt": [
+        515.52,
+        547.2
+      ],
+      "raster_images": 0,
+      "vector": true,
+      "pdf_fonttype": 42,
+      "embedded_truetype": [
+        "/CZNGML+ArialMT",
+        "/BVYTCB+Arial-BoldMT"
+      ]
+    },
+    "png": {
+      "text_boxes": 174,
+      "pairs_checked": 15051,
+      "text_overlaps": 0,
+      "out_of_bounds": 0,
+      "dimensions_px": [
+        2148,
+        2280
+      ],
+      "dpi": 300,
+      "encoded_dpi": [
+        299.9994,
+        299.9994
+      ]
+    }
+  },
+  "output_sha256": {
+    "scripts/12_make_complete_figures.py": "2cd34f0327efd2d95136ecf03060eab23683d61f08f658c6624edc11f4dda824",
+    "figures/Fig_R1_Independent_Core_v2.pdf": "e97f432e067341bdecff204d30641a677a352856c0bcc856797668b01bbc4f10",
+    "figures/Fig_R1_Independent_Core_v2.png": "a8a2313825e02fa43ef4f833f96b361d5e42b15ef9b90d69f9749cca4a6b62f9",
+    "tables/Table_R1_Independent_Core_v2.tex": "83f48247b84b814637dab62959b4e7412f503a410a3b3e1e2a5b277e488807a1",
+    "tables/Table_R4_Runtime_Comparison.tex": "5b7125ae16079a2384e4ac134ef503054dce7f276f621655054e9c760c33e9b5"
+  },
+  "selection": {
+    "population": "All",
+    "benchmark": "matched80",
+    "intact": "native",
+    "oracle_table_only": "STMS (JSEN25-Ref)",
+    "timed_methods": [
+      "CESS-BLR",
+      "CESS-BLR-CA",
+      "FBLPF-ABOW",
+      "FBLPF-ABOW (sym)",
+      "STMS (JSEN25)"
+    ]
+  },
+  "versions": {
+    "matplotlib": "3.11.0",
+    "pandas": "3.0.3",
+    "pypdf": "6.21.4"
+  }
+}

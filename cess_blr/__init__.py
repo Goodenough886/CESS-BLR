@@ -28,7 +28,25 @@ from cess_blr_at import (
     strict_local_at_clean,
 )
 
+_CA_EXPORTS = (
+    "confidence_adaptive_clean",
+    "confidence_adaptive_variants",
+    "measure_event_features",
+    "overlap_add_ca_clean",
+    "streaming_ca_clean",
+)
+
+
+def __getattr__(name):
+    # The controller imports the base estimator. Allow either package to load first.
+    if name in _CA_EXPORTS:
+        import cess_blr_ca
+        return getattr(cess_blr_ca, name)
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+
+
 __all__ = [
+    *_CA_EXPORTS,
     "AdaptiveOptions",
     "adaptive_clean",
     "protected_clean",

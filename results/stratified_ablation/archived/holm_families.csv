@@ -1,0 +1,135 @@
+panel,axis,family,planned,tested,axis_tests
+R02,consistency,R02|consistency|6|12|Far|additional,20,20,840
+R02,consistency,R02|consistency|6|12|Far|core,30,30,840
+R02,consistency,R02|consistency|6|12|Near minus Far|DID,20,20,840
+R02,consistency,R02|consistency|6|12|Near|additional,20,20,840
+R02,consistency,R02|consistency|6|12|Near|core,30,30,840
+R02,consistency,R02|consistency|6|2|Far|additional,20,20,840
+R02,consistency,R02|consistency|6|2|Far|core,30,30,840
+R02,consistency,R02|consistency|6|2|Near minus Far|DID,20,20,840
+R02,consistency,R02|consistency|6|2|Near|additional,20,20,840
+R02,consistency,R02|consistency|6|2|Near|core,30,30,840
+R02,consistency,R02|consistency|6|3|Far|additional,20,20,840
+R02,consistency,R02|consistency|6|3|Far|core,30,30,840
+R02,consistency,R02|consistency|6|3|Near minus Far|DID,20,20,840
+R02,consistency,R02|consistency|6|3|Near|additional,20,20,840
+R02,consistency,R02|consistency|6|3|Near|core,30,30,840
+R02,consistency,R02|consistency|6|5|Far|additional,20,20,840
+R02,consistency,R02|consistency|6|5|Far|core,30,30,840
+R02,consistency,R02|consistency|6|5|Near minus Far|DID,20,20,840
+R02,consistency,R02|consistency|6|5|Near|additional,20,20,840
+R02,consistency,R02|consistency|6|5|Near|core,30,30,840
+R02,consistency,R02|consistency|6|8|Far|additional,20,20,840
+R02,consistency,R02|consistency|6|8|Far|core,30,30,840
+R02,consistency,R02|consistency|6|8|Near minus Far|DID,20,20,840
+R02,consistency,R02|consistency|6|8|Near|additional,20,20,840
+R02,consistency,R02|consistency|6|8|Near|core,30,30,840
+R02,consistency,R02|consistency|6|>=2|Far|additional,20,20,840
+R02,consistency,R02|consistency|6|>=2|Far|core,30,30,840
+R02,consistency,R02|consistency|6|>=2|Near minus Far|DID,20,20,840
+R02,consistency,R02|consistency|6|>=2|Near|additional,20,20,840
+R02,consistency,R02|consistency|6|>=2|Near|core,30,30,840
+R02,consistency,R02|consistency|6|>=3|Far|additional,20,20,840
+R02,consistency,R02|consistency|6|>=3|Far|core,30,30,840
+R02,consistency,R02|consistency|6|>=3|Near minus Far|DID,20,20,840
+R02,consistency,R02|consistency|6|>=3|Near|additional,20,20,840
+R02,consistency,R02|consistency|6|>=3|Near|core,30,30,840
+R02,count,R02|count|6|12|pooled|additional,20,20,300
+R02,count,R02|count|6|12|pooled|core,30,30,300
+R02,count,R02|count|6|1|pooled|additional,20,20,300
+R02,count,R02|count|6|1|pooled|core,30,30,300
+R02,count,R02|count|6|2|pooled|additional,20,20,300
+R02,count,R02|count|6|2|pooled|core,30,30,300
+R02,count,R02|count|6|3|pooled|additional,20,20,300
+R02,count,R02|count|6|3|pooled|core,30,30,300
+R02,count,R02|count|6|5|pooled|additional,20,20,300
+R02,count,R02|count|6|5|pooled|core,30,30,300
+R02,count,R02|count|6|8|pooled|additional,20,20,300
+R02,count,R02|count|6|8|pooled|core,30,30,300
+R02,strength,R02|strength|0|0|pooled|additional,10,0,0
+R02,strength,R02|strength|0|0|pooled|core,30,20,380
+R02,strength,R02|strength|12|1+5|pooled|additional,10,10,380
+R02,strength,R02|strength|12|1+5|pooled|core,30,30,380
+R02,strength,R02|strength|12|1|pooled|additional,10,10,380
+R02,strength,R02|strength|12|1|pooled|core,30,30,380
+R02,strength,R02|strength|12|5|pooled|additional,10,10,380
+R02,strength,R02|strength|12|5|pooled|core,30,30,380
+R02,strength,R02|strength|3|1+5|pooled|additional,10,10,380
+R02,strength,R02|strength|3|1+5|pooled|core,30,30,380
+R02,strength,R02|strength|3|1|pooled|additional,10,10,380
+R02,strength,R02|strength|3|1|pooled|core,30,30,380
+R02,strength,R02|strength|3|5|pooled|additional,10,10,380
+R02,strength,R02|strength|3|5|pooled|core,30,30,380
+R02,strength,R02|strength|6|1+5|pooled|additional,10,10,380
+R02,strength,R02|strength|6|1+5|pooled|core,30,30,380
+R02,strength,R02|strength|6|1|pooled|additional,10,10,380
+R02,strength,R02|strength|6|1|pooled|core,30,30,380
+R02,strength,R02|strength|6|5|pooled|additional,10,10,380
+R02,strength,R02|strength|6|5|pooled|core,30,30,380
+Screened,consistency,Screened|consistency|6|12|Far|additional,20,20,840
+Screened,consistency,Screened|consistency|6|12|Far|core,30,30,840
+Screened,consistency,Screened|consistency|6|12|Near minus Far|DID,20,20,840
+Screened,consistency,Screened|consistency|6|12|Near|additional,20,20,840
+Screened,consistency,Screened|consistency|6|12|Near|core,30,30,840
+Screened,consistency,Screened|consistency|6|2|Far|additional,20,20,840
+Screened,consistency,Screened|consistency|6|2|Far|core,30,30,840
+Screened,consistency,Screened|consistency|6|2|Near minus Far|DID,20,20,840
+Screened,consistency,Screened|consistency|6|2|Near|additional,20,20,840
+Screened,consistency,Screened|consistency|6|2|Near|core,30,30,840
+Screened,consistency,Screened|consistency|6|3|Far|additional,20,20,840
+Screened,consistency,Screened|consistency|6|3|Far|core,30,30,840
+Screened,consistency,Screened|consistency|6|3|Near minus Far|DID,20,20,840
+Screened,consistency,Screened|consistency|6|3|Near|additional,20,20,840
+Screened,consistency,Screened|consistency|6|3|Near|core,30,30,840
+Screened,consistency,Screened|consistency|6|5|Far|additional,20,20,840
+Screened,consistency,Screened|consistency|6|5|Far|core,30,30,840
+Screened,consistency,Screened|consistency|6|5|Near minus Far|DID,20,20,840
+Screened,consistency,Screened|consistency|6|5|Near|additional,20,20,840
+Screened,consistency,Screened|consistency|6|5|Near|core,30,30,840
+Screened,consistency,Screened|consistency|6|8|Far|additional,20,20,840
+Screened,consistency,Screened|consistency|6|8|Far|core,30,30,840
+Screened,consistency,Screened|consistency|6|8|Near minus Far|DID,20,20,840
+Screened,consistency,Screened|consistency|6|8|Near|additional,20,20,840
+Screened,consistency,Screened|consistency|6|8|Near|core,30,30,840
+Screened,consistency,Screened|consistency|6|>=2|Far|additional,20,20,840
+Screened,consistency,Screened|consistency|6|>=2|Far|core,30,30,840
+Screened,consistency,Screened|consistency|6|>=2|Near minus Far|DID,20,20,840
+Screened,consistency,Screened|consistency|6|>=2|Near|additional,20,20,840
+Screened,consistency,Screened|consistency|6|>=2|Near|core,30,30,840
+Screened,consistency,Screened|consistency|6|>=3|Far|additional,20,20,840
+Screened,consistency,Screened|consistency|6|>=3|Far|core,30,30,840
+Screened,consistency,Screened|consistency|6|>=3|Near minus Far|DID,20,20,840
+Screened,consistency,Screened|consistency|6|>=3|Near|additional,20,20,840
+Screened,consistency,Screened|consistency|6|>=3|Near|core,30,30,840
+Screened,count,Screened|count|6|12|pooled|additional,20,20,300
+Screened,count,Screened|count|6|12|pooled|core,30,30,300
+Screened,count,Screened|count|6|1|pooled|additional,20,20,300
+Screened,count,Screened|count|6|1|pooled|core,30,30,300
+Screened,count,Screened|count|6|2|pooled|additional,20,20,300
+Screened,count,Screened|count|6|2|pooled|core,30,30,300
+Screened,count,Screened|count|6|3|pooled|additional,20,20,300
+Screened,count,Screened|count|6|3|pooled|core,30,30,300
+Screened,count,Screened|count|6|5|pooled|additional,20,20,300
+Screened,count,Screened|count|6|5|pooled|core,30,30,300
+Screened,count,Screened|count|6|8|pooled|additional,20,20,300
+Screened,count,Screened|count|6|8|pooled|core,30,30,300
+Screened,strength,Screened|strength|0|0|pooled|additional,10,0,0
+Screened,strength,Screened|strength|0|0|pooled|core,30,20,380
+Screened,strength,Screened|strength|12|1+5|pooled|additional,10,10,380
+Screened,strength,Screened|strength|12|1+5|pooled|core,30,30,380
+Screened,strength,Screened|strength|12|1|pooled|additional,10,10,380
+Screened,strength,Screened|strength|12|1|pooled|core,30,30,380
+Screened,strength,Screened|strength|12|5|pooled|additional,10,10,380
+Screened,strength,Screened|strength|12|5|pooled|core,30,30,380
+Screened,strength,Screened|strength|3|1+5|pooled|additional,10,10,380
+Screened,strength,Screened|strength|3|1+5|pooled|core,30,30,380
+Screened,strength,Screened|strength|3|1|pooled|additional,10,10,380
+Screened,strength,Screened|strength|3|1|pooled|core,30,30,380
+Screened,strength,Screened|strength|3|5|pooled|additional,10,10,380
+Screened,strength,Screened|strength|3|5|pooled|core,30,30,380
+Screened,strength,Screened|strength|6|1+5|pooled|additional,10,10,380
+Screened,strength,Screened|strength|6|1+5|pooled|core,30,30,380
+Screened,strength,Screened|strength|6|1|pooled|additional,10,10,380
+Screened,strength,Screened|strength|6|1|pooled|core,30,30,380
+Screened,strength,Screened|strength|6|5|pooled|additional,10,10,380
+Screened,strength,Screened|strength|6|5|pooled|core,30,30,380
